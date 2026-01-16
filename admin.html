@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - VABIS Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+
+<h2>📥 Upload ngân hàng câu hỏi (Excel)</h2>
+
+<input type="file" id="excelFile" accept=".xlsx">
+<br><br>
+
+<label>Tên đề:</label>
+<input type="text" id="examName">
+
+<label>Số câu hỏi:</label>
+<input type="number" id="questionCount" value="10">
+
+<label>Mật khẩu đề:</label>
+<input type="text" id="examPassword"><br><br>
+
+<label>Thời gian mở:</label>
+<input type="datetime-local" id="startTime"><br><br>
+
+<label>Thời gian đóng:</label>
+<input type="datetime-local" id="endTime"><br><br>
+
+
+<button onclick="processExcel()">Tạo đề</button>
+
+<script src="js/excel.js"></script>
+</body>
+</html>

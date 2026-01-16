@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>VABIS Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <img src="assets/logo.png" class="logo">
+  <h1>VABIS QUIZ</h1>
+  <p>Hệ thống trắc nghiệm trực tuyến</p>
+</header>
+
+<main class="container">
+  <h2>📘 Chọn đề thi</h2>
+
+  <div class="exam-card">
+    <h3>Đề mẫu: Kinh tế vi mô</h3>
+    <p>⏱ 20 phút | 🔢 10 câu</p>
+    <button onclick="startExam()">Vào làm bài</button>
+  </div>
+</main>
+
+<script>
+  function startExam() {
+    window.location.href = "exam.html";
+  }
+</script>
+
+</body>
+</html>

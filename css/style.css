@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7f8;
+  margin: 0;
+}
+
+header {
+  background: #168C8C;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  height: 60px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.exam-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  background: #F4B400;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}

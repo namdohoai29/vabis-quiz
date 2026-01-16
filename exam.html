@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Làm bài – VABIS Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header style="background:#168C8C; color:#fff; padding:15px; text-align:center;">
+  <span id="timer" style="display:none;">⏱ 20:00</span>
+</header>
+
+<!-- FORM NHẬP THÔNG TIN -->
+<main class="container" id="studentForm">
+
+  <h2>🧑‍🎓 Thông tin sinh viên</h2>
+
+  <label>Họ và tên</label><br>
+  <input type="text" id="hoTen" required><br><br>
+
+  <label>Lớp</label><br>
+  <input type="text" id="lop" required><br><br>
+
+  <label>Mật khẩu đề</label><br>
+<input type="password" id="examPasswordInput"><br><br>
+
+
+  <button onclick="startExam()">Bắt đầu làm bài</button>
+
+</main>
+
+<!-- KHU VỰC LÀM BÀI -->
+<main class="container" id="examArea" style="display:none;">
+
+  <h2 id="question">Đang tải câu hỏi...</h2>
+
+  <div id="options"></div>
+
+  <button onclick="nextQuestion()" style="margin-top:20px;">
+    Câu tiếp theo
+  </button>
+
+</main>
+
+<script src="js/quiz.js"></script>
+<script src="js/timer.js"></script>
+
+</body>
+</html>
